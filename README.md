@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Reagan
 
-<!--
-**reaganrcarroll/reaganrcarroll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a statistics student interested in data analysis, statistical modeling, and simulation based methods.
 
-Here are some ideas to get you started:
+## Projects
+* Monte Carlo simulation comparing Welch t-test and Wilcoxon rank-sum test (R & Python)
+* Bootstrap sampling analysis in R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+* R
+* Python
+* Statistical analysis
+* Data visualization
+
+## Currently Working On
+* Expanding portfolio with PCA-based analysis
+* Learning SQL for data querying and analysis
